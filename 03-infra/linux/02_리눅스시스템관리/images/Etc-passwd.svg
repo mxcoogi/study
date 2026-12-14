@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="456.58325"
+   height="182.71645"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   sodipodi:docname="etc-passwd.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape"
+   version="1.0"
+   inkscape:export-filename="/home/arosiqueh/Documentos/Wikipedia/etc-passwd.png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300">
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective10" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="226.41329"
+     inkscape:cy="104.49214"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1280"
+     inkscape:window-height="725"
+     inkscape:window-x="0"
+     inkscape:window-y="25" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-114.47676,-312.07764)">
+    <rect
+       style="opacity:1;fill:#8080ff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect2387"
+       width="455.91699"
+       height="182.71645"
+       x="114.83013"
+       y="312.07764" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="117.13703"
+       y="325.01361"
+       id="text2383"><tspan
+         sodipodi:role="line"
+         id="tspan2385"
+         x="117.13703"
+         y="325.01361"
+         style="font-weight:bold">slice</tspan></text>
+    <rect
+       style="opacity:1;fill:#ffb380;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3159"
+       width="414.504"
+       height="159.33774"
+       x="156.24249"
+       y="312.07764" />
+    <rect
+       style="opacity:1;fill:#80ff80;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3161"
+       width="393.24399"
+       height="135.97935"
+       x="177.50235"
+       y="312.07764" />
+    <rect
+       style="opacity:1;fill:#80ffe6;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3163"
+       width="348.67099"
+       height="112.59639"
+       x="222.07413"
+       y="312.07764" />
+    <rect
+       style="opacity:1;fill:#e580ff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3165"
+       width="304.056"
+       height="89.211311"
+       x="266.69113"
+       y="312.07764" />
+    <rect
+       style="opacity:1;fill:#e5ff80;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3167"
+       width="190.87199"
+       height="65.346008"
+       x="379.87485"
+       y="312.07764" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="118.6526"
+       y="487.57709"
+       id="text2407"><tspan
+         sodipodi:role="line"
+         id="tspan2409"
+         x="118.6526"
+         y="487.57709">Nombre de usuario</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="151.66669"
+       y="325.01361"
+       id="text2486"><tspan
+         sodipodi:role="line"
+         id="tspan2490"
+         x="151.66669"
+         y="325.01361"
+         style="font-weight:bold">:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="160.73154"
+       y="325.01361"
+       id="text2492"><tspan
+         sodipodi:role="line"
+         id="tspan2494"
+         x="160.73154"
+         y="325.01361"
+         style="font-weight:bold">x</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="180.63077"
+       y="325.01361"
+       id="text2496"><tspan
+         sodipodi:role="line"
+         id="tspan2498"
+         x="180.63077"
+         y="325.01361"
+         style="font-weight:bold">1002</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="270.23981"
+       y="325.01361"
+       id="text2500"><tspan
+         sodipodi:role="line"
+         id="tspan2502"
+         x="270.23981"
+         y="325.01361"
+         style="font-weight:bold">Usuario Slice,,,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="384.60385"
+       y="325.01361"
+       id="text2504"><tspan
+         sodipodi:role="line"
+         id="tspan2506"
+         x="384.60385"
+         y="325.01361"
+         style="font-weight:bold">/home/slice</tspan></text>
+    <rect
+       style="opacity:1;fill:#ff5555;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3173"
+       width="100.7574"
+       height="41.996689"
+       x="469.98953"
+       y="312.07764" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="474.59875"
+       y="325.01361"
+       id="text2508"><tspan
+         sodipodi:role="line"
+         id="tspan2510"
+         x="474.59875"
+         y="325.01361"
+         style="font-weight:bold">/bin/bash</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="225.30931"
+       y="325.01361"
+       id="text2512"><tspan
+         sodipodi:role="line"
+         id="tspan2514"
+         x="225.30931"
+         y="325.01361"
+         style="font-weight:bold">1002</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="172.73779"
+       y="325.01361"
+       id="text2516"><tspan
+         sodipodi:role="line"
+         id="tspan2518"
+         x="172.73779"
+         y="325.01361"
+         style="font-weight:bold">:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="217.41632"
+       y="325.01361"
+       id="text2520"><tspan
+         sodipodi:role="line"
+         id="tspan2522"
+         x="217.41632"
+         y="325.01361"
+         style="font-weight:bold">:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="262.09488"
+       y="325.01361"
+       id="text2524"><tspan
+         sodipodi:role="line"
+         id="tspan2526"
+         x="262.09488"
+         y="325.01361"
+         style="font-weight:bold">:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="375.35736"
+       y="325.01361"
+       id="text2528"><tspan
+         sodipodi:role="line"
+         id="tspan2530"
+         x="375.35736"
+         y="325.01361"
+         style="font-weight:bold">:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="465.35226"
+       y="325.01361"
+       id="text2532"><tspan
+         sodipodi:role="line"
+         id="tspan2534"
+         x="465.35226"
+         y="325.01361"
+         style="font-weight:bold">:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="160.5685"
+       y="464.32492"
+       id="text2540"><tspan
+         sodipodi:role="line"
+         id="tspan2542"
+         x="160.5685"
+         y="464.32492">Contraseña</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="181.3246"
+       y="440.13568"
+       id="text2544"><tspan
+         sodipodi:role="line"
+         id="tspan2546"
+         x="181.3246"
+         y="440.13568">ID de usuario (UID)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="225.89659"
+       y="416.28851"
+       id="text2548"><tspan
+         sodipodi:role="line"
+         id="tspan2550"
+         x="225.89659"
+         y="416.28851">ID de grupo (GID)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="270.51361"
+       y="394.33035"
+       id="text2552"><tspan
+         sodipodi:role="line"
+         id="tspan2554"
+         x="270.51361"
+         y="394.33035">Información del usuario</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="384.20151"
+       y="369.06219"
+       id="text2556"><tspan
+         sodipodi:role="line"
+         id="tspan2558"
+         x="384.20151"
+         y="369.06219">Carpeta personal</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Bitstream Vera Sans"
+       x="474.1983"
+       y="346.86865"
+       id="text2560"><tspan
+         sodipodi:role="line"
+         id="tspan2562"
+         x="474.1983"
+         y="346.86865">Shell</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:1px;stroke-linecap:square;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 114.97676,330.20583 L 570.56002,330.20583"
+       id="path2460"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="143.18912"
+       y="175.64539"
+       id="text3348"
+       transform="translate(111.64833,312.07764)"><tspan
+         sodipodi:role="line"
+         id="tspan3350"
+         x="143.18912"
+         y="175.64539" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="247.1976"
+       y="480.31049"
+       id="text3352"><tspan
+         sodipodi:role="line"
+         id="tspan3354"
+         x="247.1976"
+         y="480.31049"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans">Nombre que identifica al usuario en el sistema.</tspan><tspan
+         sodipodi:role="line"
+         x="247.1976"
+         y="490.31049"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3356">Debe tener entre 1 y 32 caracteres.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="243.23535"
+       y="457.48508"
+       id="text3362"><tspan
+         sodipodi:role="line"
+         x="243.23535"
+         y="457.48508"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3400">Una x indica que la contraseña se encuentra encriptada en /etc/shadow.</tspan><tspan
+         sodipodi:role="line"
+         x="243.23535"
+         y="467.48508"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan2549">Debe tener entre 6 y 8 caracteres como mínimo.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="309.3512"
+       y="433.73529"
+       id="text3368"><tspan
+         sodipodi:role="line"
+         x="309.3512"
+         y="433.73529"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3424">El 0 está reservado para root y 1-99 para cuentas predefinidas. </tspan><tspan
+         sodipodi:role="line"
+         x="309.3512"
+         y="443.73529"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3452">100-999 para cuentas administrativas del sistema.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="345.23459"
+       y="410.185"
+       id="text3374"><tspan
+         sodipodi:role="line"
+         x="345.23459"
+         y="410.185"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3378">ID del grupo principal del usuario.</tspan><tspan
+         sodipodi:role="line"
+         x="345.23459"
+         y="420.185"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3416">La información de los grupos está en /etc/groups.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="426.14435"
+       y="386.98367"
+       id="text3380"><tspan
+         sodipodi:role="line"
+         x="426.14435"
+         y="386.98367"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3384">Nombre, ubicación, teléfono</tspan><tspan
+         sodipodi:role="line"
+         x="426.14435"
+         y="396.98367"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3404">del trabajo, de la oficina.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="500.82236"
+       y="362.95868"
+       id="text3386"><tspan
+         sodipodi:role="line"
+         x="500.82236"
+         y="362.95868"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3412">Ruta de la </tspan><tspan
+         sodipodi:role="line"
+         x="500.82236"
+         y="372.95868"
+         style="font-weight:normal;-inkscape-font-specification:Bitstream Vera Sans"
+         id="tspan3444">carpeta personal.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:8px;font-style:normal;font-weight:bold;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans;-inkscape-font-specification:Sans"
+       x="148.13887"
+       y="142.05782"
+       id="text3358"
+       transform="translate(111.64833,312.07764)"><tspan
+         sodipodi:role="line"
+         id="tspan3360"
+         x="148.13887"
+         y="142.05782" /></text>
+  </g>
+</svg>
